@@ -1,0 +1,9 @@
+# Data lokal dan backup pengguna — jangan pernah di-commit
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+kelola-akun-backup*.json
+kelola-akun-profil*.csv
+.env
+.env.*
+node_modules/
+.DS_Store

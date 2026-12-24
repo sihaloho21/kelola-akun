@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelola Akun — Manajer Profil Aman</title>
+<meta name="description" content="Manajer profil Gmail, Facebook, dan TikTok versi aman: tanpa menyimpan password, secret 2FA, cookie, atau token.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">KA</div>
+      <div>
+        <div class="brand-name">KELOLA AKUN</div>
+        <div class="brand-sub">Manajer Profil Aman</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-view="kontrol" class="active">Pusat Kontrol</button>
+      <button data-view="akun">Data Akun</button>
+      <button data-view="browser">Profil Browser</button>
+      <button data-view="foto">Foto &amp; Info Profil</button>
+      <button data-view="antrean">Antrean &amp; Log</button>
+      <button data-view="proxy">Proxy</button>
+      <button data-view="pengaturan">Pengaturan</button>
+      <button data-view="runner">Runner &amp; Installer</button>
+    </nav>
+    <div class="side-note">
+      Login manual sekali per profil. Password, secret 2FA, cookie, token, dan password proxy
+      <strong>tidak pernah disimpan</strong>.
+    </div>
+    <div class="side-stat" id="sideStat"></div>
+  </aside>
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+      <div>
+        <h1 id="pageTitle">Pusat Kontrol</h1>
+        <p id="pageSub">Kelola profil Gmail, Facebook, dan TikTok dari satu meja kontrol.</p>
+      </div>
+    </header>
+    <main id="app"></main>
+    <footer class="footer">
+      Kelola Akun versi aman — perencana dan pencatat saja. Tidak ada auto-login, auto-posting,
+      komentar massal, auto-like, atau auto-nonton. Data tersimpan lokal di browser ini (localStorage).
+    </footer>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
