@@ -1,0 +1,5 @@
+{
+  "name": "Kelola Akun — Manajer Profil Aman",
+  "description": "Manajer profil Gmail, Facebook, dan TikTok versi aman: tanpa menyimpan password, secret 2FA, cookie, atau token.",
+  "requestFramePermissions": []
+}

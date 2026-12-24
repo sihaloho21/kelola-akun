@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kelola Akun — Manajer Profil Aman</title>
-<meta name="description" content="Manajer profil Gmail, Facebook, dan TikTok versi aman: tanpa menyimpan password, secret 2FA, cookie, atau token.">
+<meta name="description" content="Manajer profil Gmail, Facebook, dan TikTok dengan brankas lokal terenkripsi untuk menyimpan password, secret 2FA TOTP, cookie sesi, token akses, dan password proxy.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
       <div class="brand-mark">KA</div>
       <div>
         <div class="brand-name">KELOLA AKUN</div>
-        <div class="brand-sub">Manajer Profil Aman</div>
+        <div class="brand-sub">Manajer Profil &amp; Brankas</div>
       </div>
     </div>
     <nav class="nav" id="nav">
@@ -25,11 +25,12 @@
       <button data-view="antrean">Antrean &amp; Log</button>
       <button data-view="proxy">Proxy</button>
       <button data-view="pengaturan">Pengaturan</button>
-      <button data-view="runner">Runner &amp; Installer</button>
+      <button data-view="runner">Runner Lokal</button>
     </nav>
+    <div id="vaultSide"></div>
     <div class="side-note">
-      Login manual sekali per profil. Password, secret 2FA, cookie, token, dan password proxy
-      <strong>tidak pernah disimpan</strong>.
+      Rahasia akun (password, secret 2FA, cookie, token, password proxy) hanya disimpan
+      <strong>lokal di browser ini</strong> dan dapat dikunci dengan Master Password AES-GCM.
     </div>
     <div class="side-stat" id="sideStat"></div>
   </aside>
@@ -43,11 +44,12 @@
     </header>
     <main id="app"></main>
     <footer class="footer">
-      Kelola Akun versi aman — perencana dan pencatat saja. Tidak ada auto-login, auto-posting,
-      komentar massal, auto-like, atau auto-nonton. Data tersimpan lokal di browser ini (localStorage).
+      Kelola Akun — manajer profil, brankas rahasia lokal, dan Auto-Login via Runner Desktop Lokal. Tidak ada bot komentar massal,
+      auto-like, auto-nonton, atau auto-posting. Data tersimpan lokal di browser ini (localStorage).
     </footer>
   </div>
 </div>
+<div id="modalRoot"></div>
 <div class="toast" id="toast" role="status"></div>
 <script src="app.js"></script>
 </body>

@@ -1,0 +1,17 @@
+{
+  "name": "kelola-akun",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Manajer profil Gmail, Facebook, dan TikTok versi aman: tanpa menyimpan password, secret 2FA, cookie, atau token.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "runner": "node kelola-runner.js",
+    "build": "node --check server.js && node --check app.js && node --check kelola-runner.js",
+    "lint": "node --check server.js && node --check app.js && node --check kelola-runner.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
